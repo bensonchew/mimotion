@@ -17,11 +17,11 @@ jobs:
           token: ${{ secrets.PAT }} #此处PAT需要申请，教程详见：README
           
           # 2. 新增：随机等待 0 ~ 3599 秒（即 0 ~ 59 分钟）
-      - name: 随机延迟
-        run: |
-          DELAY=$((RANDOM % 3600))
-          echo "本次将随机等待 $DELAY 秒（约 $((DELAY / 60)) 分钟）..."
-          sleep $DELAY
+      #- name: 随机延迟
+      #  run: |
+     #     DELAY=$((RANDOM % 3600))
+     #     echo "本次将随机等待 $DELAY 秒（约 $((DELAY / 60)) 分钟）..."
+     #     sleep $DELAY
           
       - name: Update system and install zsh
         run: |
